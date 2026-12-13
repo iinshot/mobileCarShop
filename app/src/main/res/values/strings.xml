@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">Автосалон</string>
+
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="logout">Выход</string>
+    <string name="confirm_email">Подтверждение e-mail</string>
+    <string name="username">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="email">E-mail</string>
+    <string name="fio">ФИО</string>
+    <string name="birthday">Дата рождения (дд.мм.гггг)</string>
+    <string name="code">Код из письма</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="continue_guest">Продолжить как гость</string>
+
+    <string name="home_title">Автосалон — каталог</string>
+    <string name="section_data">Данные</string>
+    <string name="section_reference">Справочники</string>
+    <string name="favorites">Избранное</string>
+
+    <string name="cars">Автомобили</string>
+    <string name="workers">Работники</string>
+    <string name="clients">Клиенты</string>
+    <string name="companies">Компании</string>
+    <string name="directors">Директора</string>
+    <string name="drivers">Водители</string>
+    <string name="sellers">Продавцы</string>
+    <string name="accountants">Бухгалтеры</string>
+    <string name="lifeguards">Охранники</string>
+    <string name="admissions">Журнал поставок</string>
+    <string name="expanses">Журнал расходов</string>
+
+    <string name="add">Добавить</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="refresh">Обновить</string>
+    <string name="search">Поиск</string>
+    <string name="back">Назад</string>
+    <string name="details">Подробнее</string>
+    <string name="select">Выбрать</string>
+
+    <string name="field_mark">Марка</string>
+    <string name="field_model">Модель</string>
+    <string name="field_color">Цвет</string>
+    <string name="field_complectation">Комплектация</string>
+    <string name="field_year">Год выпуска</string>
+    <string name="field_vin">VIN</string>
+    <string name="field_surname">Фамилия</string>
+    <string name="field_firstname">Имя</string>
+    <string name="field_lastname">Отчество</string>
+    <string name="field_phone">Телефон</string>
+    <string name="field_address">Адрес</string>
+    <string name="field_salary">Зарплата</string>
+    <string name="field_post">Должность</string>
+    <string name="field_experience">Стаж</string>
+
+    <string name="menu_language">Язык</string>
+    <string name="menu_russian">Русский</string>
+    <string name="menu_english">English</string>
+    <string name="menu_about">О приложении</string>
+    <string name="menu_favorites">Избранное</string>
+
+    <string name="add_to_favorites">В избранное</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+    <string name="added_to_favorites">Добавлено в избранное</string>
+    <string name="removed_from_favorites">Удалено из избранного</string>
+    <string name="favorites_empty">Список избранного пуст</string>
+
+    <string name="call">Позвонить</string>
+    <string name="share">Поделиться</string>
+    <string name="open_map">На карте</string>
+    <string name="website">Сайт автосалона</string>
+
+    <string name="loading">Загрузка…</string>
+    <string name="error_network">Ошибка сети. Проверьте сервер.</string>
+    <string name="empty_list">Список пуст</string>
+    <string name="nothing_selected">Ничего не выбрано</string>
+    <string name="selected_fmt">Выбрано: %1$s</string>
+
+    <string name="role_guest">Гость</string>
+    <string name="role_user">Пользователь</string>
+    <string name="role_admin">Администратор</string>
+    <string name="welcome_fmt">Добро пожаловать, %1$s</string>
+
+    <string name="about_text">Автосалон — учебное приложение (лабораторные работы по Android). Серверная часть: FastAPI + PostgreSQL. Клиент: Jetpack Compose.</string>
+
+    <string name="field_name_company">Название компании</string>
+    <string name="field_profit">Прибыль</string>
+    <string name="field_budget">Бюджет</string>
+    <string name="field_current_car">Текущее авто</string>
+    <string name="field_prefer_car">Желаемое авто</string>
+    <string name="field_expanse_type">Тип расхода</string>
+    <string name="field_expanse_sum">Сумма</string>
+    <string name="field_expanse_name">Название</string>
+    <string name="field_admission_date">Дата поставки (ГГГГ-ММ-ДД)</string>
+    <string name="field_seller_type">Тип продавца</string>
+    <string name="field_car_number">Гос. номер</string>
+    <string name="field_snacks">Перекусы</string>
+    <string name="field_qual">Квалификация</string>
+    <string name="field_kit">Набор</string>
+    <string name="field_uniform">Форма</string>
+    <string name="field_security_zone">Зона охраны</string>
+    <string name="created_ok">Запись создана</string>
+    <string name="updated_ok">Запись обновлена</string>
+    <string name="deleted_ok">Запись удалена</string>
+    <string name="shake_refreshed">Встряхивание — список обновлён</string>
+</resources>

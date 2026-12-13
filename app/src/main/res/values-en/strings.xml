@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">Car Shop</string>
+
+    <string name="login">Sign in</string>
+    <string name="register">Sign up</string>
+    <string name="logout">Log out</string>
+    <string name="confirm_email">Confirm e-mail</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="email">E-mail</string>
+    <string name="fio">Full name</string>
+    <string name="birthday">Birthday (dd.mm.yyyy)</string>
+    <string name="code">Code from e-mail</string>
+    <string name="have_account">Already have an account? Sign in</string>
+    <string name="no_account">No account? Sign up</string>
+    <string name="continue_guest">Continue as guest</string>
+
+    <string name="home_title">Car Shop — catalog</string>
+    <string name="section_data">Data</string>
+    <string name="section_reference">Reference</string>
+    <string name="favorites">Favorites</string>
+
+    <string name="cars">Cars</string>
+    <string name="workers">Workers</string>
+    <string name="clients">Clients</string>
+    <string name="companies">Companies</string>
+    <string name="directors">Directors</string>
+    <string name="drivers">Drivers</string>
+    <string name="sellers">Sellers</string>
+    <string name="accountants">Accountants</string>
+    <string name="lifeguards">Guards</string>
+    <string name="admissions">Admission journal</string>
+    <string name="expanses">Expense journal</string>
+
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="refresh">Refresh</string>
+    <string name="search">Search</string>
+    <string name="back">Back</string>
+    <string name="details">Details</string>
+    <string name="select">Select</string>
+
+    <string name="field_mark">Make</string>
+    <string name="field_model">Model</string>
+    <string name="field_color">Color</string>
+    <string name="field_complectation">Trim</string>
+    <string name="field_year">Year</string>
+    <string name="field_vin">VIN</string>
+    <string name="field_surname">Surname</string>
+    <string name="field_firstname">First name</string>
+    <string name="field_lastname">Middle name</string>
+    <string name="field_phone">Phone</string>
+    <string name="field_address">Address</string>
+    <string name="field_salary">Salary</string>
+    <string name="field_post">Position</string>
+    <string name="field_experience">Experience</string>
+
+    <string name="menu_language">Language</string>
+    <string name="menu_russian">Русский</string>
+    <string name="menu_english">English</string>
+    <string name="menu_about">About</string>
+    <string name="menu_favorites">Favorites</string>
+
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    <string name="favorites_empty">Favorites list is empty</string>
+
+    <string name="call">Call</string>
+    <string name="share">Share</string>
+    <string name="open_map">On map</string>
+    <string name="website">Dealer website</string>
+
+    <string name="loading">Loading…</string>
+    <string name="error_network">Network error. Check the server.</string>
+    <string name="empty_list">List is empty</string>
+    <string name="nothing_selected">Nothing selected</string>
+    <string name="selected_fmt">Selected: %1$s</string>
+
+    <string name="role_guest">Guest</string>
+    <string name="role_user">User</string>
+    <string name="role_admin">Administrator</string>
+    <string name="welcome_fmt">Welcome, %1$s</string>
+
+    <string name="about_text">Car Shop — educational Android app (lab works). Backend: FastAPI + PostgreSQL. Client: Jetpack Compose.</string>
+
+    <string name="field_name_company">Company name</string>
+    <string name="field_profit">Profit</string>
+    <string name="field_budget">Budget</string>
+    <string name="field_current_car">Current car</string>
+    <string name="field_prefer_car">Preferred car</string>
+    <string name="field_expanse_type">Expense type</string>
+    <string name="field_expanse_sum">Amount</string>
+    <string name="field_expanse_name">Name</string>
+    <string name="field_admission_date">Admission date (YYYY-MM-DD)</string>
+    <string name="field_seller_type">Seller type</string>
+    <string name="field_car_number">Plate number</string>
+    <string name="field_snacks">Snacks</string>
+    <string name="field_qual">Qualification</string>
+    <string name="field_kit">Kit</string>
+    <string name="field_uniform">Uniform</string>
+    <string name="field_security_zone">Security zone</string>
+    <string name="created_ok">Record created</string>
+    <string name="updated_ok">Record updated</string>
+    <string name="deleted_ok">Record deleted</string>
+    <string name="shake_refreshed">Shake — list refreshed</string>
+</resources>
